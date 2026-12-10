@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ES195 Materials Study Guide</title>
+<meta name="claude:search" content="An interactive exam study guide for a first-year Materials for Engineering module, organised week by week. Each lecture has full notes with labelled slides, diagrams, formulas, worked examples and practice with answers, plus a quiz, flashcards, an interactive mock exam, solved past papers, a cheat sheet and calculators. It looks like a travel-booking app, with a search pill, category chips and rounded picture cards. Also known as a revision app, course companion or exam prep hub.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#e0284f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ES195">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="stylesheet" href="vendor/fonts/plus-jakarta-sans.css">
+<style>
+/* VOICE everyday study companion: warm, clear, confident, never childish
+   IDEA a travel-booking app where each lecture week is a stay you book, visit and tick off
+   PICTURE the ten-week exam journey drawn as a grid of lecture tiles that fill as chapters are learned, beside a large exam countdown
+   COLOUR pure white ground, charcoal ink, rose-coral accent, teal for exam topics, amber for coursework, family colours for metals/ceramics/polymers/composites
+   TYPE Plus Jakarta Sans 800 for titles, Plus Jakarta Sans 400–600 for text
+   LAYOUT laptop: countdown left, week grid right, picture cards below; phone: title, grid, buttons stacked, chips scroll sideways */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141417);--ink:light-dark(#222222,#f1f1f3);--mut:light-dark(#6a6a6a,#a9a9b2);--line:light-dark(#e6e6e6,#2f2f35);--card:light-dark(#ffffff,#1e1e23);--soft:light-dark(#f6f6f7,#1a1a1f);--acc:light-dark(#e0284f,#ff5c7a);--accs:light-dark(#fde8ed,#3a1a22);--ex:light-dark(#0b7f78,#40c9bf);--exs:light-dark(#e1f4f2,#123330);--cw:light-dark(#b35f00,#f5ab52);--cws:light-dark(#fdf0de,#3a2a14);--me:light-dark(#3767b0,#7fa8ec);--ce:light-dark(#c9701c,#f0a35a);--po:light-dark(#22925a,#5fd394);--co:light-dark(#7d52b8,#b897ea);--ok:light-dark(#11865a,#4fd39a);--bad:light-dark(#c62a2a,#ff7b7b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+</style>
+<link rel="stylesheet" href="app.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const r=c.closest('table').rows[0];c.dataset.l=(r&&r.cells[i]?r.cells[i].textContent:'')}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top" id="top">
+ <div class="bar">
+  <a class="logo" href="#home" aria-label="Home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3l11 6.3v13.4L16 29 5 22.7V9.3z" class="lg1"/><path d="M16 3v26M5 9.3l22 13.4M27 9.3L5 22.7" class="lg2"/><circle cx="16" cy="16" r="3.2" class="lg3"/></svg><span>ES195<small>Materials for Engineering</small></span></a>
+  <label class="pill" for="q"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="q" type="search" placeholder="Search notes, formulas, questions…" autocomplete="off"></label>
+  <a class="count" id="count" href="#mock"></a>
+ </div>
+ <nav class="chips" id="chips" aria-label="Sections"></nav>
+</header>
+<main id="main" tabindex="-1"><p class="loading">Loading the study guide…</p></main>
+<div class="lbox" id="lb" hidden><button class="lbx" id="lbx" aria-label="Close">×</button><button class="lbp" id="lbp" aria-label="Previous">‹</button><figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure><button class="lbn" id="lbn" aria-label="Next">›</button></div>
+<script src="data/ch1.js"></script>
+<script src="data/ch2.js"></script>
+<script src="data/ch3.js"></script>
+<script src="data/ch4.js"></script>
+<script src="data/extras.js"></script>
+<script src="data/papers.js"></script>
+<script src="data/mock.js"></script>
+<script src="data/slidenotes.js"></script>
+<script src="dg.js"></script>
+<script src="app.js"></script>
+<script src="offline.js"></script>
+</body>
+</html>

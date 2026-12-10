@@ -1,0 +1,17 @@
+{
+  "name": "ES195 Materials Study Guide",
+  "short_name": "ES195",
+  "description": "ES195 Materials for Engineering study guide: week-by-week notes with labelled slides, worked examples, exercises, cheat sheet, quiz, flashcards, mock exam, solved past papers and calculators. Works offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#e0284f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
